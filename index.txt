@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+
+  <aside class="sidebar">
+    <h2>💰 Expense Tracker</h2>
+    <ul>
+      <li>🏠 Dashboard</li>
+      <li>📊 Analytics</li>
+      <li>💳 Expenses</li>
+      <li>⚙️ Settings</li>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+
+  <main class="main">
+
+```
+<!-- HEADER -->
+<header>
+  <h1>Expense Dashboard</h1>
+</header>
+
+<!-- CARDS -->
+<section class="cards">
+  <div class="card c1">
+    <h3>Total Spent</h3>
+    <p>₹5000</p>
+  </div>
+
+  <div class="card c2">
+    <h3>Top Category</h3>
+    <p>Food 🍔</p>
+  </div>
+
+  <div class="card c3">
+    <h3>Budget Left</h3>
+    <p>₹3000</p>
+  </div>
+</section>
+
+<!-- CHART -->
+<section class="chart">
+  <h2>📊 Monthly Overview</h2>
+
+  <div class="bars">
+
+    <div class="bar">
+      <div class="bar-fill" style="height:60%"></div>
+      <span>Jan</span>
+    </div>
+
+    <div class="bar">
+      <div class="bar-fill" style="height:80%"></div>
+      <span>Feb</span>
+    </div>
+
+    <div class="bar">
+      <div class="bar-fill" style="height:40%"></div>
+      <span>Mar</span>
+    </div>
+
+    <div class="bar">
+      <div class="bar-fill" style="height:90%"></div>
+      <span>Apr</span>
+    </div>
+
+    <div class="bar">
+      <div class="bar-fill" style="height:70%"></div>
+      <span>May</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- TRANSACTIONS -->
+<section class="transactions">
+  <h2>🧾 Recent Transactions</h2>
+
+  <div class="transaction">
+    <span>Pizza 🍕</span>
+    <span>₹500</span>
+  </div>
+
+  <div class="transaction">
+    <span>Uber 🚕</span>
+    <span>₹300</span>
+  </div>
+
+  <div class="transaction">
+    <span>Shopping 🛒</span>
+    <span>₹1200</span>
+  </div>
+
+</section>
+```
+
+  </main>
+
+</div>
+
+</body>
+</html>
